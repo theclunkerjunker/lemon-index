@@ -5,7 +5,7 @@ a monthly index from 2015, median offers for 223 models by model year and
 condition, and figures for every state. Free to use under
 [CC BY 4.0](LICENSE).
 
-**Release of November 17, 2026, covering sales through October 2026.** The
+**Release of December 3, 2026, covering sales through October 2026.** The
 figures come from 690,000+ vehicle purchases made since 2013 by The Clunker
 Junker, LLC, the company that operates [Lemondrove](https://lemondrove.com/).
 Lemondrove publishes them, and plans to update them monthly, at
@@ -26,7 +26,7 @@ The Lemon Index, monthly. Average offer for vehicles that do not drive, and the 
 
 ### `data/offers-by-model.csv`
 
-Offers by make, model and model year. Median offers for 223 models by model year, over every sale and by the condition the seller reported, with sample sizes. Purchases since 2021. 3,153 rows.
+Offers by make, model and model year. Median offers for 223 models by model year, over every sale and by the condition the seller reported, with sample sizes. Purchases since 2021. 3,155 rows.
 
 | Column | Meaning |
 |---|---|
