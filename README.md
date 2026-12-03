@@ -88,7 +88,10 @@ Use it for anything, commercial or not. In return, credit "Lemondrove" and
 link to [lemondrove.com/data](https://lemondrove.com/data/) or to the page you
 used.
 
-> Lemondrove, "The Lemon Index," October 2026 release, lemondrove.com/value/.
+> Lemondrove, "The Lemon Index," October 2026 release, lemondrove.com/value/. https://doi.org/10.5281/zenodo.24792851
+
+The DOI is the Zenodo record for this data set and always leads to the newest
+release.
 
 Browse the same data with charts: [the Lemon Index](https://lemondrove.com/value/),
 [scrap prices](https://lemondrove.com/value/scrap-prices/) and
