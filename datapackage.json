@@ -1,6 +1,6 @@
 {
   "name": "lemon-index",
-  "title": "The Lemon Index: what junk cars sell for in the United States",
+  "title": "The Lemondrove Index: what junk cars sell for in the United States",
   "description": "Monthly average offer for vehicles that do not drive (from 2015), median offers by make, model, model year and condition (purchases since 2021), and state figures. From vehicle purchases made by The Clunker Junker, LLC, published by Lemondrove.",
   "homepage": "https://lemondrove.com/data/",
   "version": "2026-12-03",
@@ -37,7 +37,7 @@
     {
       "name": "lemon-index-monthly",
       "path": "data/lemon-index-monthly.csv",
-      "title": "The Lemon Index, monthly",
+      "title": "The Lemondrove Index, monthly",
       "description": "Average offer for vehicles that do not drive, and the scrap car price per ton, by month, 2015 to October 2026.",
       "format": "csv",
       "mediatype": "text/csv",
@@ -52,7 +52,7 @@
           {
             "name": "lemon_index_usd",
             "type": "number",
-            "description": "The Lemon Index: the average offer, in nominal U.S. dollars, for vehicles bought that month that did not drive."
+            "description": "The Lemondrove Index: the average offer, in nominal U.S. dollars, for vehicles bought that month that did not drive. The column keeps the name the index had until December 2026."
           },
           {
             "name": "scrap_car_usd_per_ton",

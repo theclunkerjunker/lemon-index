@@ -1,4 +1,4 @@
-# The Lemon Index: open data on what junk cars sell for
+# The Lemondrove Index: open data on what junk cars sell for
 
 Real prices paid for used, broken and end-of-life cars in the United States:
 a monthly index from 2015, median offers for 223 models by model year and
@@ -11,16 +11,20 @@ Junker, LLC, the company that operates [Lemondrove](https://lemondrove.com/).
 Lemondrove publishes them, and plans to update them monthly, at
 [lemondrove.com/data](https://lemondrove.com/data/).
 
+**The name.** It was called the Lemon Index until December 2026. File names,
+column names and this repository's address are unchanged, so earlier
+downloads, scripts and citations still work.
+
 ## Files
 
 ### `data/lemon-index-monthly.csv`
 
-The Lemon Index, monthly. Average offer for vehicles that do not drive, and the scrap car price per ton, by month, 2015 to October 2026. 142 rows.
+The Lemondrove Index, monthly. Average offer for vehicles that do not drive, and the scrap car price per ton, by month, 2015 to October 2026. 142 rows.
 
 | Column | Meaning |
 |---|---|
 | `month` | Calendar month, YYYY-MM. |
-| `lemon_index_usd` | The Lemon Index: the average offer, in nominal U.S. dollars, for vehicles bought that month that did not drive. |
+| `lemon_index_usd` | The Lemondrove Index: the average offer, in nominal U.S. dollars, for vehicles bought that month that did not drive. The column keeps the name the index had until December 2026. |
 | `scrap_car_usd_per_ton` | Price per ton paid for scrap cars, nominal U.S. dollars. |
 | `scrap_measured` | "yes" when the scrap price was measured from that month's purchases; "no" when too few old cars were bought to measure it and it was estimated from the U.S. Bureau of Labor Statistics scrap index (series WPU1012). |
 
@@ -88,12 +92,12 @@ Use it for anything, commercial or not. In return, credit "Lemondrove" and
 link to [lemondrove.com/data](https://lemondrove.com/data/) or to the page you
 used.
 
-> Lemondrove, "The Lemon Index," October 2026 release, lemondrove.com/value/. https://doi.org/10.5281/zenodo.24792851
+> Lemondrove, "The Lemondrove Index," October 2026 release, lemondrove.com/value/. https://doi.org/10.5281/zenodo.24792851
 
 The DOI is the Zenodo record for this data set and always leads to the newest
 release.
 
-Browse the same data with charts: [the Lemon Index](https://lemondrove.com/value/),
+Browse the same data with charts: [the Lemondrove Index](https://lemondrove.com/value/),
 [scrap prices](https://lemondrove.com/value/scrap-prices/) and
 [research](https://lemondrove.com/research/). Questions, or a cut of the data
 you need for a story: press@lemondrove.com.

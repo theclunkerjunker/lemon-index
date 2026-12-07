@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below and link to https://lemondrove.com/data/."
 type: dataset
-title: "The Lemon Index"
+title: "The Lemondrove Index"
 authors:
   - name: "Lemondrove"
     website: "https://lemondrove.com/"
