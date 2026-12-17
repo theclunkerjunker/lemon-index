@@ -1,12 +1,12 @@
 # The Lemondrove Index: open data on what junk cars sell for
 
 Real prices paid for used, broken and end-of-life cars in the United States:
-a monthly index from 2015, median offers for 223 models by model year and
+a monthly index from 2015, median prices paid for 223 models by model year and
 condition, and figures for every state. Free to use under
 [CC BY 4.0](LICENSE).
 
-**Release of December 3, 2026, covering sales through October 2026.** The
-figures come from 690,000+ vehicle purchases made since 2013 by The Clunker
+**Release of December 17, 2026, covering sales through November 2026.** The
+figures come from 700,000+ vehicle purchases made since 2013 by The Clunker
 Junker, LLC, the company that operates [Lemondrove](https://lemondrove.com/).
 Lemondrove publishes them, and plans to update them monthly, at
 [lemondrove.com/data](https://lemondrove.com/data/).
@@ -19,18 +19,18 @@ downloads, scripts and citations still work.
 
 ### `data/lemon-index-monthly.csv`
 
-The Lemondrove Index, monthly. Average offer for vehicles that do not drive, and the scrap car price per ton, by month, 2015 to October 2026. 142 rows.
+The Lemondrove Index, monthly. Average price paid for vehicles that do not drive, and the scrap car price per ton, by month, 2015 to November 2026. 143 rows.
 
 | Column | Meaning |
 |---|---|
 | `month` | Calendar month, YYYY-MM. |
-| `lemon_index_usd` | The Lemondrove Index: the average offer, in nominal U.S. dollars, for vehicles bought that month that did not drive. The column keeps the name the index had until December 2026. |
+| `lemon_index_usd` | The Lemondrove Index: the average price paid, in nominal U.S. dollars, for vehicles bought that month that did not drive. The column keeps the name the index had until December 2026. |
 | `scrap_car_usd_per_ton` | Price per ton paid for scrap cars, nominal U.S. dollars. |
 | `scrap_measured` | "yes" when the scrap price was measured from that month's purchases; "no" when too few old cars were bought to measure it and it was estimated from the U.S. Bureau of Labor Statistics scrap index (series WPU1012). |
 
 ### `data/offers-by-model.csv`
 
-Offers by make, model and model year. Median offers for 223 models by model year, over every sale and by the condition the seller reported, with sample sizes. Purchases since 2021. 3,155 rows.
+Offers by make, model and model year. Median prices paid for 223 models by model year, over every sale and by the condition the seller reported, with sample sizes. Purchases since 2021. 3,167 rows.
 
 | Column | Meaning |
 |---|---|
@@ -38,21 +38,21 @@ Offers by make, model and model year. Median offers for 223 models by model year
 | `model` | Vehicle model. |
 | `model_year` | Model year. |
 | `sample_size` | Number of purchases of that model and model year. |
-| `median_offer_all_conditions_usd` | Median offer over every purchase, nominal U.S. dollars. |
-| `median_offer_runs_and_drives_usd` | Median offer where the seller reported the car runs and drives. Empty where fewer than 5 sold in that condition. |
-| `median_offer_not_driving_body_intact_usd` | Median offer where the car did not drive and the seller reported no body damage. Empty where fewer than 5 sold in that condition. |
-| `median_offer_not_driving_body_damage_usd` | Median offer where the car did not drive and the seller reported body damage. Empty where fewer than 5 sold in that condition. |
+| `median_offer_all_conditions_usd` | Median price paid over every purchase, nominal U.S. dollars. |
+| `median_offer_runs_and_drives_usd` | Median price paid where the seller reported the car runs and drives. Empty where fewer than 5 sold in that condition. |
+| `median_offer_not_driving_body_intact_usd` | Median price paid where the car did not drive and the seller reported no body damage. Empty where fewer than 5 sold in that condition. |
+| `median_offer_not_driving_body_damage_usd` | Median price paid where the car did not drive and the seller reported body damage. Empty where fewer than 5 sold in that condition. |
 
 ### `data/offers-by-state.csv`
 
-Offers by state. For each state and the District of Columbia: purchases, the average offer for cars that do not drive, and pickup and payment figures. Each row covers the last 90 days, or the last 12 months in states with few sales; the window is in the file. 51 rows.
+Offers by state. For each state and the District of Columbia: purchases, the average price paid for cars that do not drive, and pickup and payment figures. Each row covers the last 90 days, or the last 12 months in states with few sales; the window is in the file. 51 rows.
 
 | Column | Meaning |
 |---|---|
 | `state` | Two-letter postal abbreviation. |
 | `window_days` | How many days the row covers: 90, or 365 for states with few sales. |
 | `purchases_in_window` | Purchases in that window. |
-| `average_offer_not_driving_usd` | Average offer for vehicles that did not drive, nominal U.S. dollars. |
+| `average_offer_not_driving_usd` | Average price paid for vehicles that did not drive, nominal U.S. dollars. |
 | `median_days_to_scheduled_pickup` | Median calendar days from the seller accepting to the scheduled pickup date. |
 | `pickups_scheduled_within_2_days_pct` | Share of pickups scheduled within two days of accepting, percent. |
 | `paid_as_first_accepted_pct` | Share of sales paid exactly the amount the seller first accepted, percent. |
@@ -92,7 +92,7 @@ Use it for anything, commercial or not. In return, credit "Lemondrove" and
 link to [lemondrove.com/data](https://lemondrove.com/data/) or to the page you
 used.
 
-> Lemondrove, "The Lemondrove Index," October 2026 release, lemondrove.com/value/. https://doi.org/10.5281/zenodo.24792851
+> Lemondrove, "The Lemondrove Index," November 2026 release, lemondrove.com/value/. https://doi.org/10.5281/zenodo.24792851
 
 The DOI is the Zenodo record for this data set and always leads to the newest
 release.

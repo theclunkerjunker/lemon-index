@@ -3,8 +3,8 @@
  "license": "CC BY 4.0",
  "attribution": "Lemondrove (lemondrove.com)",
  "sample": false,
- "asOf": "2026-12-03",
- "through": "2026-10",
+ "asOf": "2026-12-17",
+ "through": "2026-11",
  "monthly": [
   {
    "m": "2015-01",
@@ -590,7 +590,7 @@
   },
   {
    "m": "2023-02",
-   "index": 531.6,
+   "index": 532.3,
    "steel": 219,
    "steelMeasured": true
   },
@@ -794,43 +794,43 @@
   },
   {
    "m": "2025-12",
-   "index": 577.8,
+   "index": 577.6,
    "steel": 171,
    "steelMeasured": true
   },
   {
    "m": "2026-01",
-   "index": 592.6,
+   "index": 592.5,
    "steel": 181,
    "steelMeasured": true
   },
   {
    "m": "2026-02",
-   "index": 664.6,
+   "index": 664.5,
    "steel": 196,
    "steelMeasured": true
   },
   {
    "m": "2026-03",
-   "index": 689.4,
+   "index": 689.2,
    "steel": 193,
    "steelMeasured": true
   },
   {
    "m": "2026-04",
-   "index": 682.4,
+   "index": 682.3,
    "steel": 198,
    "steelMeasured": true
   },
   {
    "m": "2026-05",
-   "index": 658.9,
+   "index": 658.7,
    "steel": 200,
    "steelMeasured": true
   },
   {
    "m": "2026-06",
-   "index": 607.7,
+   "index": 607.9,
    "steel": 197,
    "steelMeasured": true
   },
@@ -842,20 +842,26 @@
   },
   {
    "m": "2026-08",
-   "index": 555.5,
+   "index": 555,
    "steel": 196,
    "steelMeasured": true
   },
   {
    "m": "2026-09",
-   "index": 533.6,
+   "index": 533.4,
    "steel": 193,
    "steelMeasured": true
   },
   {
    "m": "2026-10",
-   "index": 528.7,
+   "index": 531.6,
    "steel": 198,
+   "steelMeasured": true
+  },
+  {
+   "m": "2026-11",
+   "index": 517.6,
+   "steel": 197,
    "steelMeasured": true
   }
  ]
